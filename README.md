@@ -30,4 +30,4 @@ Biomedical Engineering student at **CUCEI, Universidad de Guadalajara** (Mexico)
 
 Research internships, summer research programs and collaborations in biomedical AI, neuroengineering and medical devices.
 
-[LinkedIn](https://www.linkedin.com/in/edgar-arellano-3b7402287/) · [ORCID](https://orcid.org/0009-0001-3104-0676)
+[LinkedIn](https://www.linkedin.com/in/edgar-arellano-hdez/) · [ORCID](https://orcid.org/0009-0001-3104-0676)
